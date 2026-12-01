@@ -1,0 +1,116 @@
+:root{
+    --gray-color: rgb(199, 199, 199);
+}
+
+
+.header{
+    display: flex;
+    background-color: white;
+    height: 60px;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    border-bottom: 1px rgb(201, 201, 201) solid;
+    z-index: 10000;
+}
+
+.menu{
+    width: 24px;
+    padding: 17px;
+    transition: background-color 0.1s;
+}
+.menu:hover{
+    background-color: gray;
+    color: var(--gray-color);
+}
+.youtube-logo{
+    width: 80px;
+}
+.left-section{
+    width: 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-shrink: 0;
+    padding-right: 20px;
+    padding-left: 4px;
+}
+
+
+
+
+.input{
+    height: 36px;
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border: solid rgb(181, 181, 181) 2px;
+    padding-left: 10px;
+    flex: 1;
+
+}
+.search{
+    width: 33px;
+    background-color: rgb(231, 231, 231);
+    height: 38px;
+    margin-left: -1px;
+    padding-right: 15px;
+    padding-left: 10px;
+    border-top-right-radius: 18px;
+    border: 1px solid rgb(181, 181, 181);
+    border-bottom-right-radius: 18px;
+}
+.middle-section{
+    max-width: 500px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex: 1;
+    flex-direction: row;
+}
+
+.voice{
+    width: 32px;
+    background-color: rgb(231, 231, 231);
+    border-radius: 50%;
+    padding: 4px;
+    margin-left: 10px;
+}
+.create-icon{
+    width: 32px;
+}
+.notification{
+    width: 32px;
+}
+.profile{
+    width: 40px;
+    border-radius: 50%;
+}
+.right-section{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 150px;
+    gap: 15px;
+    flex-shrink: 0;
+    padding-left: 20px;
+    padding-right: 10px;
+}
+
+
+.notification-number{
+    position: relative;
+}
+.notification-number3{
+    position: absolute;
+    top: -2px;
+    right: -5px;
+    background-color: red;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+}
